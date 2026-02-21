@@ -1,0 +1,9 @@
+git <-- sagt, dass jetzt ein git befehlt kommt
+git init <-- initialisieren/leeres reposetory starten (:=ausgegrauter ordner - speichert alle aktionen die man durchführt)
+git add #.txt   <-- fügt die Datei hinzu, d.h. tracked die, d.h. wählt die aus für neue version (noch nicht comitted, nur dafür ausgewählt) <-- danach steht A dort
+git add .       <-- fügt alle Datein hinzu
+git commit -m "Nachricht hier einfügen"     <--alternativ über SourceControl->Commit Button
+git push        <-- hier lädt tatsächlich dann auf gitHub hoch
+
+Symbole Neben den DateiNamen: U (:= untracked - git weiß davon noch nix), A (:= added), M (:= modified)
+Commit (:= Gespeicherte Version erzeugen)
